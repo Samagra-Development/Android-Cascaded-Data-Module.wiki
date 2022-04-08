@@ -1,6 +1,6 @@
 # Welcome to the Android-Cascaded-Data-Module wiki!
+> The aim is to create an android library capable of enabling 2 features -
 
-## The aim is to create an android library capable of enabling 2 features -
 ### 1. Nested/Cascaded dropdowns
 
 ![cascaded](https://user-images.githubusercontent.com/87115901/162379073-9ea691a9-3c68-4ece-abad-b8e8d12a9276.gif)
